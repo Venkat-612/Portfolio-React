@@ -1,0 +1,42 @@
+/* Footer container */
+footer {
+  padding: 2rem 1rem;
+  background-color: black
+  border-top: 1px solid rgba(55, 65, 81, 0.5); /* semi-transparent border */
+  backdrop-filter: blur(5px); /* subtle glass effect */
+}
+
+/* Footer text */
+footer p {
+  color: #9ca3af; /* gray-400 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.875rem; /* 14px */
+  line-height: 1.5;
+  transition: color 0.3s ease;
+}
+
+/* Heart icon */
+footer p .heart-icon,
+footer p svg {
+  color: #ef4444; /* red-500 */
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect on heart */
+footer p .heart-icon:hover,
+footer p svg:hover {
+  transform: scale(1.3) rotate(-15deg);
+  color: #f87171; /* slightly lighter red */
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  footer p {
+    font-size: 0.8rem;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}

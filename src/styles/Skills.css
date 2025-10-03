@@ -1,0 +1,148 @@
+/* Section */
+.skills-section {
+  padding: 5rem 1rem;
+  background-color: #f0f4f8; /* subtle background */
+}
+
+/* Container */
+.skills-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Heading */
+.skills-heading {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.skills-heading h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #111827;
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.skills-heading h2::after {
+  content: "";
+  position: absolute;
+  bottom: -0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10rem;
+  height: 0.25rem;
+  background: linear-gradient(to right, #3b82f6, #8b5cf6, #ec4899);
+  border-radius: 9999px;
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+}
+
+.skills-heading p {
+  font-size: 1.125rem;
+  color: #4b5563;
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+/* Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+/* Skill Card Base */
+.skill-card {
+  padding: 2rem;
+  border-radius: 2rem;
+  text-align: center;
+  color: white;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Unique Styling for each card */
+.skill-card:nth-child(1) {
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+}
+.skill-card:nth-child(1):hover {
+  background: linear-gradient(135deg, #60a5fa, #3b82f6);
+  transform: translateY(-8px) scale(1.05);
+}
+
+.skill-card:nth-child(2) {
+  background: linear-gradient(135deg, #ec4899, #f472b6);
+}
+.skill-card:nth-child(2):hover {
+  background: linear-gradient(135deg, #f472b6, #ec4899);
+  transform: translateY(-8px) scale(1.05);
+}
+
+.skill-card:nth-child(3) {
+  background: linear-gradient(135deg, #f59e0b, #fbbf24);
+}
+.skill-card:nth-child(3):hover {
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  transform: translateY(-8px) scale(1.05);
+}
+
+.skill-card:nth-child(4) {
+  background: linear-gradient(135deg, #10b981, #34d399);
+}
+.skill-card:nth-child(4):hover {
+  background: linear-gradient(135deg, #34d399, #10b981);
+  transform: translateY(-8px) scale(1.05);
+}
+
+.skill-card:nth-child(5) {
+  background: linear-gradient(135deg, #8b5cf6, #a78bfa);
+}
+.skill-card:nth-child(5):hover {
+  background: linear-gradient(135deg, #a78bfa, #8b5cf6);
+  transform: translateY(-8px) scale(1.05);
+}
+
+/* Last Skill Card - Agentic AI */
+.skill-card:last-child {
+  background: linear-gradient(135deg, #4dffa6, #9f7aea); /* Pink to Purple */
+}
+.skill-card:last-child:hover {
+  background: linear-gradient(135deg, #9f7aea, #ff4d6d);
+  transform: translateY(-8px) scale(1.05);
+}
+
+/* Icon */
+.skill-card .icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  transition: transform 0.4s ease, color 0.4s ease;
+}
+
+/* Icon hover animation */
+.skill-card:hover .icon {
+  transform: rotate(20deg) scale(1.3);
+  color: #fffacd;
+}
+
+/* Card title */
+.skill-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+/* Card description */
+.skill-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.9);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
